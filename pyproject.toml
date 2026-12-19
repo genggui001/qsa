@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qsa"
+version = "0.5.0"
+description = "Packed QSA indexer and bit-masked FlashAttention-2 for NVIDIA SM80 and SM90"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5", "triton>=3.7.1"]
+readme = "README.md"
+keywords = ["attention", "cuda", "pytorch", "triton"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C++",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "licenses/*.txt"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["qsa"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+extend-exclude = ["third_party"]
+
+[tool.ruff.lint]
+extend-select = ["I"]

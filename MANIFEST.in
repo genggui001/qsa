@@ -1,0 +1,9 @@
+include LICENSE NOTICE
+include THIRD_PARTY.md
+recursive-include csrc *.cu *.h
+recursive-include third_party *.h *.hpp *.cuh *.inl
+recursive-include licenses *.txt
+recursive-include tests *.py
+recursive-include benchmarks *.py
+recursive-include docs *.md
+global-exclude *.so *.o *.py[cod]

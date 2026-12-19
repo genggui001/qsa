@@ -1,0 +1,5 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+third_party/** linguist-vendored -whitespace -text
+licenses/** -whitespace -text

@@ -1,0 +1,28 @@
+# Native extensions and Python builds
+*.so
+*.o
+*.a
+*.whl
+*.egg-info/
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+/release/
+*.tar.gz
+
+# Test outputs and developer environments
+/results/
+/.local/
+*.log
+.env
+.env.*
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.idea/
+.vscode/
+.DS_Store

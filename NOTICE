@@ -1,0 +1,19 @@
+QSA
+
+The QSA code is licensed under the Apache License, Version 2.0.
+This distribution also includes code from the following projects.
+
+FlashAttention 2.8.3 — BSD-3-Clause
+Copyright (c) 2022, the respective contributors listed in
+licenses/flash-attention-AUTHORS.txt. QSA modifies the forward and
+backward kernels to apply the packed attention mask.
+
+CUTLASS — BSD-3-Clause
+Copyright (c) 2017 - 2025 NVIDIA CORPORATION & AFFILIATES.
+Individual source files retain their own notices.
+
+vLLM 0.35.0 — Apache-2.0
+The filtered TopK implementation is from the vLLM project.
+
+See licenses/ for the third-party license texts. The source distribution
+includes THIRD_PARTY.md with the exact upstream revisions.
